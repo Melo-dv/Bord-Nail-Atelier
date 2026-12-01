@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Bordo_Nail_Atelier_final.html" }
+  ]
+}
